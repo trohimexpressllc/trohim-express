@@ -1,0 +1,32 @@
+:root{--ink:#1d2328;--muted:#58636b;--bg:#f6f5f1;--panel:#ffffff;--line:#d9d6cc;--road:#242c31;--sign:#f2b705;--link:#1b5e8a}
+@media (prefers-color-scheme:dark){:root{--ink:#eceae3;--muted:#a7b0b6;--bg:#171c20;--panel:#20272c;--line:#36403f;--road:#0f1316;--link:#7fbfe8}}
+*{box-sizing:border-box}
+html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:var(--link)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--sign);outline-offset:2px}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header.site{background:var(--road);color:#fff}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:.04em;font-size:1.15rem}
+.brand svg{flex:none}
+nav a{color:#fff;text-decoration:none;margin-left:20px;font-size:.95rem;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--sign)}
+.hero{background:var(--road);color:#fff;padding:56px 0 64px;border-bottom:8px solid var(--sign)}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 16px;max-width:15em}
+.hero p{max-width:36em;margin:0;color:#d6dbde;font-size:1.1rem}
+main{padding:40px 0 56px}
+h2{font-size:1.5rem;margin:40px 0 12px;line-height:1.25}
+h3{font-size:1.1rem;margin:24px 0 6px}
+main>.wrap>h1{font-size:2rem;margin:0 0 4px;line-height:1.2}
+.updated{color:var(--muted);margin:0 0 24px}
+ul{padding-left:1.2em}li{margin:6px 0}
+.services{list-style:none;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.services li{margin:0;background:var(--panel);border:1px solid var(--line);border-left:6px solid var(--sign);padding:14px 16px;font-weight:600}
+.contact{background:var(--panel);border:1px solid var(--line);padding:20px 24px}
+.contact dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:8px 24px}
+.contact dt{color:var(--muted)}.contact dd{margin:0;overflow-wrap:anywhere}
+footer.site{background:var(--road);color:#c3cacf;padding:28px 0;font-size:.92rem}
+footer.site a{color:#fff}
+footer.site p{margin:4px 0}
+@media (max-width:560px){body{font-size:16px}nav a{margin:0 16px 0 0}.contact dl{grid-template-columns:1fr;gap:2px}.contact dd{margin-bottom:10px}}
